@@ -1,0 +1,3 @@
+Fonte: https://github.com/remotion-dev/skills (skill remotion-best-practices)
+Installata con: npx skills add remotion-dev/skills@remotion-best-practices -g -y
+Data: 2026-11-27
