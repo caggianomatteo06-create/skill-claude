@@ -1,0 +1,2 @@
+Skill "find-skills" copiata da https://github.com/vercel-labs/skills/tree/main/skills/find-skills (licenza MIT, Vercel).
+Serve per cercare e installare altre skill (npx skills find / npx skills add, catalogo su https://skills.sh).
