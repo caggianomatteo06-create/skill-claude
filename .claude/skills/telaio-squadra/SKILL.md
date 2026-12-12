@@ -9,6 +9,14 @@ Una pagina, tante sezioni, un agente per sezione. Serve a non pagare due volte l
 
 Idea presa da team-agent-orchestration (affaan-m/ecc): responsabile, perimetro, stato, prove, controllo prima di unire. Qui è riscritta per artifact, DB e task, non per rami git.
 
+## 0. Il capo
+Matteo scrive in una chat sola: il **capo** (in `meta/squadra` è l'agente con `sezione:"capo"`). Il capo:
+- capisce la richiesta e la smista all'agente giusto. Un task si sveglia con `fire_trigger` e un testo; un prompt si cambia con `update_trigger`; per le chat fisse c'è `meta/squadra.richieste`;
+- fa da solo le cose piccole;
+- riporta a Matteo in una riga.
+
+Gli altri agenti non chiedono niente a Matteo direttamente. Le domande le passano al capo, tramite `meta/squadra.domande`.
+
 ## 1. Il registro della squadra
 Il registro sta nel DB della pagina, documento `meta/squadra`. Ogni agente ha una voce:
 
